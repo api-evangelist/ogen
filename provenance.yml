@@ -11,6 +11,9 @@ artifacts:
   conformance/ogen-conformance.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/ogen-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   finops/ogen-finops.yml:
     method: generated
     evidence: declared in the artifact
@@ -23,6 +26,9 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/ogen-integration-edges.yml:
     method: searched
     evidence: declared in the artifact
@@ -32,7 +38,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -98,6 +104,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/ogen-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -130,6 +139,9 @@ artifacts:
     evidence: declared in the artifact
   skills/ogen-validate-openapi.md:
     method: generated
+    evidence: declared in the artifact
+  terms/ogen-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vocabulary/ogen-extensions.yml:
     method: searched
